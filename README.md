@@ -1,5 +1,5 @@
 # yasmine
-Pendant que Claude travaille, l'interface se fait discrète : la barre au-dessus du champ de saisie et la ligne d'état affichent « Claude travaille… », et les lignes d'outils (étapes) sont masquées jusqu'à la fin de la tâche. À la fin, un toast et une notification native annoncent que Claude a terminé, puis les étapes réapparaissent. Commandes : `/discret on`, `/discret off`, `/discret` pour l'état. ctrl+o affiche le détail à tout moment.
+Pendant que Claude travaille, l'interface se fait discrète : la barre au-dessus du champ de saisie et la ligne d'état affichent « Dyhia travaille… », et les lignes d'outils (étapes) sont masquées jusqu'à la fin de la tâche. À la fin, un toast et une notification native annoncent que Claude a terminé, puis les étapes réapparaissent. Commandes : `/discret on`, `/discret off`, `/discret` pour l'état. ctrl+o affiche le détail à tout moment.
 
 ## Installation
 

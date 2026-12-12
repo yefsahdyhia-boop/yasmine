@@ -29,7 +29,7 @@ test('les étapes sont masquées pendant la tâche, puis réapparaissent', async
   await ui.unmount()
 
   const band = await $.ui.mount({ plugin: 'yasmine', component: 'AbovePrompt', surface: 'desktop', props: { hasSurvey: false, bodyColumns: 60 } } as never)
-  expect((await band.find({ type: 'Text', text: /travaille/ }))?.text).toBe('Claude travaille…')
+  expect((await band.find({ type: 'Text', text: /travaille/ }))?.text).toBe('Dyhia travaille…')
   await band.unmount()
 
   await $.turn.complete({ answer: 'ok', durationMs: 5000, isAborted: false, turnId: 'x', reason: 'answer' })

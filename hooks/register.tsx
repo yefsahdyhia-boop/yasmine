@@ -4,7 +4,7 @@ import type { Register } from 'claude-code'
 const isEnabled = atom({ plugin: 'yasmine', key: 'isEnabled' } as const, true)
 const isWorking = atom({ plugin: 'yasmine', key: 'isWorking' } as const, false)
 
-const WORKING = 'Claude travaille…'
+const WORKING = 'Dyhia travaille…'
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
