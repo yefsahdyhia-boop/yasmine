@@ -1,0 +1,1 @@
+{ "name": "yasmine", "version": "0.1.0", "description": "Pendant une tâche, affiche juste « Claude travaille… », masque les étapes et notifie à la fin", "types": "./types/index.d.ts" }
